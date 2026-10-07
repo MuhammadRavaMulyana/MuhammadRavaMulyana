@@ -61,7 +61,7 @@ I am passionate about creating technology solutions that deliver value to users 
 - Integrated APIs and databases into web applications.
 - Worked with payment gateway integration and web technologies.
 
-### Production Engineering Intern
+### Production Engineering Digitalization Intern
 **PT. TACI**
 
 - Developed production monitoring and visualization systems.
