@@ -10,9 +10,11 @@
 <a href="https://www.linkedin.com/in/muhammadravamulyana/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://portofolio-rava.vercel.app/">
 <img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+
 <a href="https://giraffe-36tf2j.my.canva.site/">
 <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=canva&logoColor=white"/>
 </a>
@@ -200,6 +202,13 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 </p>
 
+<p>
+
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white"/>
+
+</p>
+
 ### Web Developer — Project Experience
 **PT. Metindo Tech Indonesia**
 
@@ -259,9 +268,11 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=MuhammadRavaMulyana&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&rank_icon=github&title_color=7C3AED&icon_color=8B5CF6"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=transparent" alt="GitHub Profile Summary"/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRavaMulyana&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=7C3AED"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRavaMulyana&theme=transparent" alt="GitHub Statistics"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRavaMulyana&theme=transparent" alt="Repositories per Language"/>
 
 </div>
 
@@ -269,7 +280,7 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=transparent&hide_border=true&ring=7C3AED&fire=8B5CF6&currStreakLabel=7C3AED&dates=8B949E"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=transparent&hide_border=true&ring=7C3AED&fire=8B5CF6&currStreakLabel=7C3AED" alt="GitHub Streak"/>
 
 </div>
 
@@ -277,19 +288,7 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRavaMulyana&bg_color=00000000&color=8B5CF6&line=7C3AED&point=A78BFA&area=true&area_color=7C3AED&hide_border=true&custom_title=GitHub%20Contribution%20Activity"/>
-
-</div>
-
-### 📅 Contribution Overview
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=transparent"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRavaMulyana&theme=transparent"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MuhammadRavaMulyana&theme=transparent"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRavaMulyana&bg_color=00000000&color=8B5CF6&line=7C3AED&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
 
 </div>
 
