@@ -1,9 +1,23 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4F46E5,100:7C3AED&text=Muhammad%20Rava%20Mulyana&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4F46E5,100:7C3AED&text=Muhammad%20Rava%20Mulyana&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=700&lines=Software+Engineering;Full-Stack+Development;Web+Application+Development;Production+Digitalization;Database+Management;System+Integration;Always+Learning+New+Technologies"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Software+Engineering;Full-Stack+Development;Backend+Development;Web+Application+Development;Production+Digitalization;Database+Management;System+Integration;Always+Learning+New+Technologies"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/muhammadravamulyana/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://portofolio-rava.vercel.app/">
+<img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://giraffe-36tf2j.my.canva.site/">
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=canva&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=MuhammadRavaMulyana&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -11,18 +25,22 @@
 
 ## 👨‍💻 About Me
 
-I am a Computer Science graduate from BINUS University, specializing in Software Engineering, with hands-on experience in software development, full-stack web development, database management, and production digitalization.
+I am a Computer Science graduate from BINUS University, specializing in Software Engineering, with hands-on experience in software development, full-stack web development, database management, system integration, and production digitalization.
+
+My professional experience includes developing web and mobile applications, manufacturing monitoring systems, product traceability solutions, and camera inspection data analysis systems.
 
 I am passionate about building reliable, scalable, and user-focused software solutions that address real-world challenges and improve business and operational efficiency.
 
-- 🎓 Computer Science Graduate — Software Engineering
+- 🎓 Computer Science Graduate — Software Engineering, BINUS University
 - 💻 Experienced in Software Engineering & Full-Stack Development
 - 🌐 Experienced with React, Next.js, Vue.js, Laravel & Tailwind CSS
 - 🗄️ Skilled in SQL, Database Management & REST API Integration
 - 📊 Experienced in Production Digitalization & Data Analysis
 - 🧪 Familiar with Software Testing & Quality Assurance
+- 🤖 Familiar with Machine Learning & Computer Vision
 - 🧠 Strong analytical thinking, problem-solving & teamwork
-- 🚀 Committed to continuous learning and professional growth
+- 🌱 Currently learning DevOps & Cloud Computing
+- 🌍 Open to local, international, and remote opportunities
 
 ---
 
@@ -32,19 +50,42 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css,dart,php"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,dart,php&perline=8"/>
 
 </p>
 
-### 🌐 Frameworks & Development
+### 🌐 Frontend Development
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,vue,laravel,tailwind,nodejs,flutter,fastapi"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind"/>
 
 </p>
 
-### 🗄️ Database & Backend
+### ⚙️ Backend Development
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,fastapi"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/System_Integration-4F46E5?style=for-the-badge"/>
+
+</p>
+
+### 📱 Mobile Development
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio"/>
+
+</p>
+
+### 🗄️ Database Management
 
 <p align="center">
 
@@ -55,7 +96,25 @@ I am passionate about building reliable, scalable, and user-focused software sol
 <p align="center">
 
 <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Database_Management-2563EB?style=for-the-badge"/>
+
+</p>
+
+### 🤖 Artificial Intelligence & Data Analysis
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,opencv"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Analysis-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Visualization-059669?style=for-the-badge"/>
 
 </p>
 
@@ -63,7 +122,15 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=selenium,git,github,vscode,figma,wordpress,postman,vercel"/>
+<img src="https://skillicons.dev/icons?i=selenium,git,github,vscode,figma,wordpress,postman,vercel&perline=8"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Software_Testing-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Manual_Testing-475569?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Debugging-DC2626?style=for-the-badge"/>
 
 </p>
 
@@ -74,43 +141,114 @@ I am passionate about building reliable, scalable, and user-focused software sol
 <img src="https://img.shields.io/badge/PLC_Integration-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Industrial_Automation-475569?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Production_Monitoring-059669?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Analysis-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Product_Traceability-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Industrial_Data_Logging-0891B2?style=for-the-badge"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/KEYENCE_KV_Studio-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/KEPServerEX-475569?style=flat-square"/>
+<img src="https://img.shields.io/badge/EasyBuilder_Pro-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL_Server_Management_Studio-CC2927?style=flat-square"/>
 
 </p>
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-### Production Engineering Digitalization Intern
+### Production Engineering Intern
 **PT. TD Automotive Compressor Indonesia (TACI)**
 
-- Developed production monitoring and visualization systems to support manufacturing operations.
-- Developed SQL-based production data collection, database management, and product traceability systems.
-- Contributed to camera inspection analysis and predictive maintenance monitoring systems.
-- Performed production data analysis to identify abnormalities and support process standardization.
-- Supported system integration and digitalization of manufacturing processes.
+*September 2026 – Present*
+
+- Developed web-based production monitoring and visualization systems to support manufacturing operations.
+- Developed SQL-based production data collection, database management, and product traceability systems using unique serial numbers.
+- Implemented Andon dashboard features, including Cycle Time Heatmaps, NG In Process monitoring, and Concentricity Test visualization.
+- Contributed to camera inspection analysis systems for abnormality detection and preventive maintenance support.
+- Developed product data tracing features to analyze manufacturing results across two production shifts.
+- Performed production data analysis and visualization to identify abnormal patterns and support process standardization.
+- Supported PLC integration, industrial data logging, SQL Server connectivity, and manufacturing digitalization.
+- Collaborated with engineers and fellow interns within a team of approximately 5–10 members.
+
+**Technologies:**
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=laravel,vue,python,js,php,git,github"/>
+
+</p>
 
 ### Software Engineer Intern
 **PT. Arkana Dwi Mutiara**
 
-- Developed and maintained websites and web applications to support business requirements.
-- Redesigned website interfaces to improve usability and user experience.
-- Contributed to mobile application development using Flutter and Firebase.
-- Performed software testing, troubleshooting, bug fixing, and website maintenance.
+- Developed, redesigned, and maintained websites and web applications to support business requirements.
+- Redesigned the Cerita Moon website to improve usability, visual appearance, and user experience.
+- Developed the Marufuku Jaya Buana website from planning through implementation and deployment.
+- Maintained Cerita Moon, Parentoday, and SRS Logistics websites through troubleshooting, bug fixing, and content updates.
+- Contributed to mobile application redesign and feature development for Parentoday using Flutter and Firebase.
+- Performed software testing, troubleshooting, and application maintenance.
 - Collaborated with teams throughout the software development lifecycle.
+
+**Technologies:**
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=wordpress,flutter,dart,firebase,html,css,js"/>
+
+</p>
+
+### Web Developer — Project Experience
+**PT. Metindo Tech Indonesia**
+
+- Developed a responsive company profile website showcasing industrial products and machinery solutions.
+- Implemented structured product categories, responsive layouts, and user-friendly navigation.
+- Developed reusable frontend components using Next.js, React, and Tailwind CSS.
+- Focused on website maintainability, usability, and professional business presentation.
+
+**Technologies:**
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,js"/>
+
+</p>
+
+---
+
+## 🎓 Education
+
+### BINUS University
+
+**Bachelor's Degree in Computer Science — Software Engineering**
+
+**Undergraduate Thesis**
+
+> Development of Web-Based Sports Court Rental Management Information System with Implementation of Multi-Tenant Architecture and Real-Time Booking System
+
+- Developed a web-based sports venue management and booking platform.
+- Implemented multi-tenant architecture to support multiple sports venue businesses.
+- Integrated online payment processing using Midtrans.
+- Implemented pessimistic locking to prevent conflicting booking transactions.
+- Developed booking management, administrative reporting, and customer-facing features.
 
 ---
 
 ## 🚀 Featured Projects
 
 | Project | Description | Technologies |
-|---------|-------------|--------------|
-| **Arenaku** | Multi-tenant sports venue booking platform with online payment integration and booking management. | Next.js, TypeScript, Tailwind CSS, Midtrans |
-| **DCM Digital Production & MOR Monitoring** | Production monitoring and visualization system for machine performance and production data. | Laravel, Vue.js, SQL Server |
-| **Auto-Analyze Camera** | Camera inspection data analysis system for abnormality detection, product traceability, and maintenance monitoring. | Python, Laravel, JavaScript |
-| **PT. Metindo Tech Indonesia** | Company profile website showcasing industrial products and machinery solutions. | Next.js, React, Tailwind CSS |
-| **QuickSign** | Sign language recognition project using computer vision and machine learning. | Python, Machine Learning, Computer Vision |
+|:--------|:------------|:-------------|
+| **Arenaku** | Multi-tenant sports venue management platform with real-time booking, online payments, booking conflict prevention, and administrative reporting. | Next.js, TypeScript, Tailwind CSS, Midtrans |
+| **Auto-Analyze Camera** | Camera inspection data analysis system for abnormality detection, product traceability, inspection trend analysis, and preventive maintenance support. | Python, Laravel, JavaScript |
+| **DCM Digital Production & MOR Monitoring** | Production monitoring and visualization system for machine performance, production achievement, and operational data. | Laravel, Vue.js, SQL Server |
+| **Andon Production Monitoring** | Manufacturing dashboard featuring Cycle Time Heatmaps, NG In Process monitoring, and Concentricity Test visualization. | Laravel, Vue.js, SQL Server |
+| **PT. Metindo Tech Indonesia** | Responsive company profile website showcasing industrial products and machinery solutions. | Next.js, React, Tailwind CSS |
+| **QuickSign** | Sign language recognition project using computer vision and machine learning. | Python, Computer Vision, Machine Learning |
+| **Cerita Moon** | Website redesign and maintenance focused on usability and user experience. | WordPress, Elementor |
+| **Parentoday** | Mobile application redesign, feature development, and website maintenance. | Flutter, Firebase, WordPress |
+| **Marufuku Jaya Buana** | Business website developed from planning through deployment. | WordPress, Elementor |
 | **Portfolio Website** | Personal portfolio website showcasing projects, experience, and technical skills. | Next.js, React, Tailwind CSS |
 | **MallPath** | Indoor navigation website designed to help users navigate shopping mall locations. | HTML, CSS, JavaScript |
 | **JeniusAcademy** | Educational website project. | HTML, CSS |
@@ -119,19 +257,41 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 ## 📊 GitHub Statistics
 
-<p align="center">
+<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhammadRavaMulyana&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=MuhammadRavaMulyana&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&rank_icon=github&title_color=7C3AED&icon_color=8B5CF6"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRavaMulyana&layout=compact&theme=transparent&hide_border=true"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRavaMulyana&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=7C3AED"/>
 
-</p>
+</div>
 
-<p align="center">
+### 🔥 GitHub Streak
 
-<img src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=transparent&hide_border=true"/>
+<div align="center">
 
-</p>
+<img width="75%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=transparent&hide_border=true&ring=7C3AED&fire=8B5CF6&currStreakLabel=7C3AED&dates=8B949E"/>
+
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRavaMulyana&bg_color=00000000&color=8B5CF6&line=7C3AED&point=A78BFA&area=true&area_color=7C3AED&hide_border=true&custom_title=GitHub%20Contribution%20Activity"/>
+
+</div>
+
+### 📅 Contribution Overview
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=transparent"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRavaMulyana&theme=transparent"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MuhammadRavaMulyana&theme=transparent"/>
+
+</div>
 
 ---
 
@@ -139,6 +299,8 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 - 💻 Software Engineering
 - 🌐 Full-Stack Web Development
+- ⚙️ Backend Development
+- 📱 Mobile Application Development
 - 🧩 System Analysis & Integration
 - 🗄️ Database Management & REST API Development
 - 🧪 Software Testing & Quality Assurance
@@ -149,11 +311,43 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Certifications
 
-- Top 10 Grand Finalist — School of Computer Science Hackathon 2024, BINUS University
-- Internet of Things (IoT) Fundamentals — Gold Certification, Skilvul
-- Badminton Training Coordinator — UKM Badminton BINUS
+- **Top 10 Grand Finalist** — School of Computer Science Hackathon 2024, BINUS University
+- **Internet of Things (IoT) Fundamentals** — Gold Certification, Skilvul
+
+---
+
+## 🤝 Organizational Experience
+
+### Badminton Training Coordinator
+**UKM Badminton BINUS University**
+
+- Coordinated badminton training activities and schedules to ensure efficient and organized sessions.
+- Collaborated with coaches to support athlete development and training effectiveness.
+- Managed participant communication, attendance tracking, and training coordination.
+- Promoted teamwork, discipline, and active engagement throughout training programs.
+
+---
+
+## 🌱 Currently Learning
+
+I am continuously expanding my knowledge in modern software engineering, cloud technologies, and development practices.
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,linux,gcp,githubactions"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/DevOps-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CI%2FCD-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Software_Architecture-7C3AED?style=for-the-badge"/>
+
+</p>
 
 ---
 
@@ -166,11 +360,15 @@ I am passionate about building reliable, scalable, and user-focused software sol
 </a>
 
 <a href="https://portofolio-rava.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Personal_Website-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://giraffe-36tf2j.my.canva.site/">
+<img src="https://img.shields.io/badge/Professional_Portfolio-7C3AED?style=for-the-badge&logo=canva&logoColor=white"/>
+</a>
+
+<a href="https://github.com/MuhammadRavaMulyana">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
@@ -183,6 +381,8 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 *"Building technology solutions that create meaningful impact."*
 
+**Open to local, international, and remote opportunities.**
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:4F46E5,100:7C3AED"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:4F46E5,100:7C3AED"/>
