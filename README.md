@@ -268,10 +268,6 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=github_dark" alt="GitHub Profile Summary"/>
-
-<br/>
-
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRavaMulyana&theme=github_dark" alt="GitHub Statistics"/>
 
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRavaMulyana&theme=github_dark" alt="Programming Languages"/>
@@ -286,12 +282,12 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 </div>
 
-### 📅 Contribution Calendar
+### 📈 Contribution Overview
 
 <div align="center">
 
 <a href="https://github.com/MuhammadRavaMulyana">
-<img width="100%" src="https://ghchart.rshah.org/39d353/MuhammadRavaMulyana" alt="GitHub Contribution Calendar"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=github_dark" alt="GitHub Contribution Overview"/>
 </a>
 
 </div>
