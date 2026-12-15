@@ -287,7 +287,7 @@ I am passionate about building reliable, scalable, and user-focused software sol
 <div align="center">
 
 <a href="https://github.com/MuhammadRavaMulyana">
-<img width="100%" src="https://github-contributions-api.deno.dev/MuhammadRavaMulyana.svg?theme=dark" alt="GitHub Contribution Calendar"/>
+<img width="100%" src="https://ghchart.xqsit94.in/dark:default/MuhammadRavaMulyana" alt="GitHub Contribution Calendar"/>
 </a>
 
 </div>
@@ -295,7 +295,7 @@ I am passionate about building reliable, scalable, and user-focused software sol
 <p align="center">
 
 <a href="https://github.com/MuhammadRavaMulyana">
-View GitHub Contributions
+View My GitHub Contributions
 </a>
 
 </p>
