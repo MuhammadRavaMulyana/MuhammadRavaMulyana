@@ -278,16 +278,16 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub Streak"/>
 
 </div>
 
-### 📈 Contribution Overview
+### 📅 Contribution Calendar
 
 <div align="center">
 
 <a href="https://github.com/MuhammadRavaMulyana">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=github_dark" alt="GitHub Contribution Overview"/>
+<img width="100%" src="https://github-contributions-api.deno.dev/MuhammadRavaMulyana.svg?theme=dark" alt="GitHub Contribution Calendar"/>
 </a>
 
 </div>
@@ -295,7 +295,7 @@ I am passionate about building reliable, scalable, and user-focused software sol
 <p align="center">
 
 <a href="https://github.com/MuhammadRavaMulyana">
-<img src="https://img.shields.io/badge/View_My_Contributions-238636?style=for-the-badge&logo=github&logoColor=white"/>
+View GitHub Contributions
 </a>
 
 </p>
