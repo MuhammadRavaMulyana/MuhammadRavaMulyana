@@ -268,11 +268,13 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=transparent" alt="GitHub Profile Summary"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhammadRavaMulyana&theme=github_dark" alt="GitHub Profile Summary"/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRavaMulyana&theme=transparent" alt="GitHub Statistics"/>
+<br/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRavaMulyana&theme=transparent" alt="Repositories per Language"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MuhammadRavaMulyana&theme=github_dark" alt="GitHub Statistics"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammadRavaMulyana&theme=github_dark" alt="Programming Languages"/>
 
 </div>
 
@@ -280,17 +282,27 @@ I am passionate about building reliable, scalable, and user-focused software sol
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=transparent&hide_border=true&ring=7C3AED&fire=8B5CF6&currStreakLabel=7C3AED" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=MuhammadRavaMulyana&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
 
 </div>
 
-### 📈 Contribution Activity
+### 📅 Contribution Calendar
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadRavaMulyana&bg_color=00000000&color=8B5CF6&line=7C3AED&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
+<a href="https://github.com/MuhammadRavaMulyana">
+<img width="100%" src="https://ghchart.rshah.org/39d353/MuhammadRavaMulyana" alt="GitHub Contribution Calendar"/>
+</a>
 
 </div>
+
+<p align="center">
+
+<a href="https://github.com/MuhammadRavaMulyana">
+<img src="https://img.shields.io/badge/View_My_Contributions-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
